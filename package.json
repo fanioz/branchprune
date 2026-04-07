@@ -1,0 +1,31 @@
+{
+  "name": "branchprune",
+  "version": "1.0.0",
+  "description": "Zero-config safe git branch cleanup — remove merged branches in seconds",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "branchprune": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc && node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["git", "branch", "cleanup", "prune", "delete", "merged", "cli"],
+  "author": "fanioz",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
